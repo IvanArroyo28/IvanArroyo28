@@ -2,9 +2,25 @@
 
 Android developer from Cartagena, Colombia 🇨🇴
 
-Systems Engineering student. I build complete Android apps with **Kotlin** and **Jetpack Compose**, from the architecture to the release.
+Systems Engineering student. I build complete Android apps with **Kotlin** and **Jetpack Compose**, from the architecture to the release, and I maintain an open-source Kotlin library published on **Maven Central**.
 
-## 🚀 Featured projects
+## 📦 Open source
+
+### [🇨🇴 colombia-kt](https://github.com/IvanArroyo28/colombia-kt)
+
+[![Maven Central](https://img.shields.io/maven-central/v/io.github.ivanarroyo28/colombia-kt)](https://central.sonatype.com/artifact/io.github.ivanarroyo28/colombia-kt)
+[![CI](https://github.com/IvanArroyo28/colombia-kt/actions/workflows/ci.yml/badge.svg)](https://github.com/IvanArroyo28/colombia-kt/actions/workflows/ci.yml)
+
+A Kotlin library with the utilities every Colombian app ends up needing: **public holidays** (Ley Emiliani and the new 2026 holiday), **business days**, **NIT verification digit** (DIAN), **pesos** formatting and amounts in words, and **DIVIPOLA** (all departments and municipalities with their DANE codes). No dependencies, works on Android and on the server.
+
+```kotlin
+implementation("io.github.ivanarroyo28:colombia-kt:0.1.0")
+```
+
+<code>Kotlin library</code> <code>Maven Central</code> <code>Explicit API</code> <code>JUnit 5</code>
+<code>GitHub Actions</code> <code>Dokka</code> · [📖 API docs](https://ivanarroyo28.github.io/colombia-kt/)
+
+## 🚀 Featured apps
 
 <table>
   <tr>
@@ -37,6 +53,7 @@ Systems Engineering student. I build complete Android apps with **Kotlin** and *
 
 ## 🔭 What I'm working on
 
+- New features for [colombia-kt](https://github.com/IvanArroyo28/colombia-kt)
 - Building small, complete Android apps with modern tools
 - Improving my English every day
 
@@ -48,6 +65,7 @@ Systems Engineering student. I build complete Android apps with **Kotlin** and *
 - **Background & widgets:** WorkManager, Glance, notifications
 - **Architecture:** MVVM, Clean Architecture, Hilt
 - **Testing & CI:** JUnit, kotlinx-coroutines-test, GitHub Actions
+- **Libraries:** Maven Central publishing (GPG signing), JitPack, Dokka
 - **Tools:** Git, GitHub, Android Studio
 
 ## 📫 Contact
